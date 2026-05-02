@@ -1,0 +1,33 @@
+# PyTorch with CUDA support - install the appropriate version for your system
+# For Jetson, use NVIDIA's pre-built wheels: https://developer.nvidia.com/embedded/downloads
+torch>=2.0.0
+
+# Gymnasium (successor to OpenAI Gym) with MuJoCo
+gymnasium[mujoco]>=0.29.0
+
+# MuJoCo physics engine
+mujoco>=3.0.0
+
+# Numerical computing
+numpy>=1.24.0
+
+# Plotting and visualization
+matplotlib>=3.7.0
+
+# Video recording
+moviepy>=1.0.3
+imageio[ffmpeg]>=2.31.0
+
+# ============================================
+# For GPU-accelerated physics (train_mjx_gpu.py)
+# ============================================
+# JAX with CUDA support (install from: https://github.com/google/jax#installation)
+# pip install --upgrade "jax[cuda12_pip]" -f https://storage.googleapis.com/jax-releases/jax_cuda_releases.html
+jax>=0.4.20
+jaxlib>=0.4.20
+flax>=0.8.0
+optax>=0.1.7
+mujoco-mjx>=3.0.0
+
+# Brax - GPU physics (train_brax_gpu.py)
+brax>=0.10.0
